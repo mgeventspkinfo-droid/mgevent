@@ -1,0 +1,381 @@
+/* ===========================================
+   MG EVENTS - CONSISTENT COLOR SCHEME
+   Primary: Gold #d4af37
+   Secondary: Dark #1a1a1a  
+   Background: White/Light Gray
+   =========================================== */
+
+:root {
+    --primary-gold: #d4af37;
+    --gold-light: #f4d03f;
+    --gold-dark: #b8860b;
+    --dark-bg: #1a1a1a;
+    --dark-secondary: #2d2d2d;
+    --light-bg: #ffffff;
+    --light-gray: #f9f9f9;
+    --text-dark: #1a1a1a;
+    --text-gray: #666666;
+    --text-light: #b0b0b0;
+}
+
+/* Section Background Colors - Alternating Pattern */
+section:nth-of-type(odd) {
+    background-color: var(--light-bg);
+}
+
+section:nth-of-type(even) {
+    background-color: var(--light-gray);
+}
+
+/* Override for specific sections */
+.hero {
+    background-color: var(--dark-bg) !important;
+}
+
+.success-metrics {
+    background: linear-gradient(135deg, var(--primary-gold) 0%, var(--gold-dark) 100%) !important;
+    color: white;
+}
+
+.award-section {
+    background: linear-gradient(135deg, var(--dark-bg) 0%, var(--dark-secondary) 100%) !important;
+}
+
+/* Section Badges - Consistent Style */
+.section-badge {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--primary-gold), var(--gold-light));
+    color: var(--dark-bg);
+    padding: 8px 20px;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+/* Consistent Heading Colors */
+.section-title,
+h2 {
+    color: var(--text-dark);
+    font-weight: 700;
+}
+
+.success-metrics .section-title,
+.success-metrics h2,
+.award-section .section-title,
+.award-section h2 {
+    color: white !important;
+}
+
+/* Consistent Text Colors */
+.section-description,
+p {
+    color: var(--text-gray);
+    line-height: 1.8;
+}
+
+.success-metrics p,
+.award-section p {
+    color: #d4d4d4 !important;
+}
+
+/* Buttons - Consistent Gold Theme */
+.btn-primary {
+    background: linear-gradient(135deg, var(--primary-gold), var(--gold-light));
+    color: var(--dark-bg);
+    border: none;
+    padding: 14px 32px;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(212, 175, 55, 0.3);
+}
+
+.btn-secondary {
+    background: linear-gradient(135deg, var(--primary-gold), var(--gold-light));
+    color: var(--dark-bg);
+    border: none;
+}
+
+.btn-outline {
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: var(--dark-bg);
+}
+
+/* Cards - Consistent Shadow & Hover */
+.service-card,
+.portfolio-item,
+.team-member,
+.package-card,
+.testimonial-slide {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.service-card:hover,
+.portfolio-item:hover,
+.team-member:hover,
+.package-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 50px rgba(212, 175, 55, 0.15);
+}
+
+.package-card .btn,
+.package-card .btn-primary {
+    margin-top: auto;
+}
+
+/* Gold Accents */
+.highlight,
+.metric-value,
+.gold-text {
+    color: var(--primary-gold) !important;
+}
+
+/* Consistent Icons */
+.fas,
+.fab {
+    color: var(--primary-gold);
+}
+
+/* Links */
+a {
+    color: var(--primary-gold);
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    color: var(--gold-dark);
+}
+
+/* Smooth Section Transitions */
+section {
+    transition: background-color 0.3s ease;
+}
+
+/* Ensure all metric items use gold */
+.metric-item {
+    color: white;
+}
+
+.metric-value {
+    color: white !important;
+    font-weight: 700;
+}
+
+.metric-suffix {
+    color: var(--gold-light);
+}
+
+.metric-label {
+    color: #e0e0e0;
+}
+
+/* Premium Why Choose Us Cards */
+.feature-card {
+    text-align: left;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    border: 1px solid rgba(212, 175, 55, 0.1);
+    overflow: hidden;
+    height: 100%;
+    padding: 0;
+    position: relative;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(212, 175, 55, 0.15);
+    border-color: var(--primary-gold);
+}
+
+.feature-image {
+    position: relative;
+    height: 180px;
+    /* Slightly reduced height for better balance */
+    overflow: hidden;
+}
+
+.feature-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.feature-card:hover .feature-image img {
+    transform: scale(1.1);
+}
+
+.feature-icon-overlay {
+    position: absolute;
+    top: -30px;
+    /* Centered overlap (half of 60px height) */
+    right: 20px;
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, var(--primary-gold), var(--gold-light));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4);
+    border: 4px solid white;
+    z-index: 10;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.feature-icon-overlay i {
+    font-size: 24px;
+    color: var(--dark-bg);
+}
+
+.feature-card:hover .feature-icon-overlay {
+    transform: scale(1.15) rotate(15deg);
+    background: var(--dark-bg);
+}
+
+.feature-card:hover .feature-icon-overlay i {
+    color: var(--primary-gold);
+}
+
+.feature-content {
+    padding: 40px 25px 30px;
+    position: relative;
+    /* Essential for absolute positioning of child */
+}
+
+.feature-card h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+    color: var(--text-dark);
+    font-weight: 700;
+}
+
+.feature-card p {
+    font-size: 15px;
+    color: var(--text-gray);
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Premium Our Process Styles */
+.our-process {
+    background-color: var(--light-bg) !important;
+}
+
+.process-timeline {
+    max-width: 1200px !important;
+    gap: 30px !important;
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)) !important;
+}
+
+.process-step {
+    background: white !important;
+    padding: 0 !important;
+    border-radius: 20px !important;
+    overflow: hidden !important;
+    border: 1px solid rgba(212, 175, 55, 0.1);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05) !important;
+    position: relative;
+    height: 100%;
+}
+
+.process-image {
+    position: relative;
+    height: 180px;
+    overflow: hidden;
+}
+
+.process-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.process-step:hover .process-image img {
+    transform: scale(1.1);
+}
+
+.process-step .process-number {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, var(--primary-gold), var(--gold-dark));
+    color: var(--dark-bg) !important;
+    border-radius: 50% !important;
+    font-size: 1.2rem !important;
+    font-weight: 800 !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3) !important;
+    border: 3px solid white !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    z-index: 5;
+}
+
+.process-content {
+    padding: 35px 25px 30px !important;
+    text-align: left;
+}
+
+.process-icon {
+    width: 55px !important;
+    height: 55px !important;
+    background: rgba(212, 175, 55, 0.1) !important;
+    color: var(--primary-gold) !important;
+    border-radius: 12px !important;
+    margin-bottom: 20px !important;
+    font-size: 1.5rem !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    transition: all 0.3s ease;
+}
+
+.process-step:hover .process-icon {
+    background: var(--primary-gold) !important;
+    color: white !important;
+    transform: translateY(-5px);
+}
+
+.process-content h3 {
+    font-size: 1.4rem !important;
+    color: var(--text-dark) !important;
+    margin-bottom: 12px !important;
+    font-weight: 700;
+}
+
+.process-content p {
+    font-size: 0.95rem !important;
+    line-height: 1.6 !important;
+    color: var(--text-gray) !important;
+    margin: 0 !important;
+}

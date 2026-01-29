@@ -1,0 +1,379 @@
+/* ========================================
+   MOBILE RESPONSIVE STYLES
+   ======================================== */
+
+/* Tablet & Below (1024px) */
+@media (max-width: 1024px) {
+    .hero h1 {
+        font-size: 3rem;
+    }
+
+    .section-title {
+        font-size: 2.5rem;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .portfolio-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile (768px and below) */
+@media (max-width: 768px) {
+
+    /* Hero Section */
+    .hero {
+        min-height: 80vh;
+        padding-top: 80px;
+    }
+
+    .hero .container {
+        padding-left: var(--space-4);
+        padding-right: var(--space-4);
+    }
+
+    .hero-content {
+        margin-top: 0 !important;
+        max-width: 100%;
+    }
+
+    .hero-badge {
+        margin-top: 0 !important;
+        font-size: 0.75rem;
+        padding: var(--space-2) var(--space-4);
+    }
+
+    .hero h1 {
+        font-size: 2.25rem;
+        line-height: 1.3;
+    }
+
+    .hero p {
+        font-size: 1rem;
+        margin-bottom: var(--space-6);
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        gap: var(--space-3);
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+        justify-content: center;
+        padding: 1rem 2rem;
+        font-size: 1rem;
+    }
+
+    /* Metrics Section */
+    .metrics-section {
+        padding: var(--space-12) 0;
+    }
+
+    .metrics-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--space-4);
+    }
+
+    .metric-value {
+        font-size: 2.5rem;
+    }
+
+    .metric-label {
+        font-size: 0.875rem;
+    }
+
+    /* Section Headers */
+    .section-header {
+        margin-bottom: var(--space-8);
+    }
+
+    .section-badge {
+        font-size: 0.75rem;
+        padding: var(--space-1) var(--space-4);
+    }
+
+    .section-title {
+        font-size: 2rem;
+        margin-bottom: var(--space-3);
+    }
+
+    .section-description {
+        font-size: 1rem;
+    }
+
+    /* Services Grid */
+    .services {
+        padding: var(--space-12) 0;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-4);
+    }
+
+    .service-card {
+        padding: var(--space-4);
+    }
+
+    .service-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 1.5rem;
+    }
+
+    .service-card h3 {
+        font-size: 1.125rem;
+    }
+
+    /* Stats Grid */
+    .stats {
+        padding: var(--space-12) 0;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-4);
+    }
+
+    .stat-card {
+        padding: var(--space-6);
+    }
+
+    .stat-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 1.5rem;
+    }
+
+    .stat-number {
+        font-size: 2.5rem;
+    }
+
+    /* Portfolio Grid */
+    .portfolio {
+        padding: var(--space-12) 0;
+    }
+
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-4);
+    }
+
+    .portfolio-item {
+        aspect-ratio: 16/9;
+    }
+
+    /* Testimonials */
+    .testimonials {
+        padding: var(--space-12) 0;
+    }
+
+    .testimonial-quote {
+        font-size: 1.125rem;
+    }
+
+    /* Team Grid */
+    .team-preview {
+        padding: var(--space-12) 0;
+    }
+
+    .team-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-4);
+    }
+
+    /* Blog Grid */
+    .blog-preview {
+        padding: var(--space-12) 0;
+    }
+
+    .blog-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-4);
+    }
+
+    /* Cities Grid */
+    .cities-section {
+        padding: var(--space-12) 0;
+    }
+
+    .cities-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-4);
+    }
+
+    /* FAQ Section */
+    .faq-section {
+        padding: var(--space-12) 0;
+    }
+
+    .faq-question h3 {
+        font-size: 1rem;
+    }
+
+    /* CTA Section */
+    .cta {
+        padding: var(--space-12) 0;
+    }
+
+    .cta h2 {
+        font-size: 2rem;
+    }
+
+    .cta p {
+        font-size: 1rem;
+    }
+
+    /* Newsletter */
+    .newsletter-section {
+        padding: var(--space-12) 0;
+    }
+
+    .newsletter-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .newsletter-text h2 {
+        font-size: 1.75rem;
+    }
+
+    .newsletter-form {
+        width: 100%;
+    }
+
+    .newsletter-form .form-group {
+        flex-direction: column;
+    }
+
+    .newsletter-form input {
+        width: 100%;
+        margin-bottom: var(--space-3);
+    }
+
+    .newsletter-form button {
+        width: 100%;
+    }
+
+    /* Video Section */
+    .video-section {
+        padding: var(--space-12) 0;
+    }
+
+    /* Why Choose Us */
+    .why-choose {
+        padding: var(--space-12) 0;
+    }
+
+    .why-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-4);
+    }
+
+    /* Process Section */
+    .our-process {
+        padding: var(--space-12) 0;
+    }
+
+    .process-timeline {
+        grid-template-columns: 1fr;
+    }
+
+    .process-step {
+        padding-left: 0;
+    }
+
+    .process-number {
+        position: static;
+        margin-bottom: var(--space-3);
+    }
+
+    /* Scroll to Top Button */
+    .scroll-top {
+        width: 45px;
+        height: 45px;
+        bottom: var(--space-4);
+        right: var(--space-4);
+    }
+
+    /* WhatsApp Float */
+    .whatsapp-float {
+        width: 50px;
+        height: 50px;
+        bottom: var(--space-4);
+        left: var(--space-4);
+        font-size: 1.5rem;
+    }
+}
+
+/* Small Mobile (480px and below) */
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 1.875rem;
+    }
+
+    .hero p {
+        font-size: 0.9375rem;
+    }
+
+    .section-title {
+        font-size: 1.75rem;
+    }
+
+    .section-description {
+        font-size: 0.9375rem;
+    }
+
+    .metrics-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .metric-value {
+        font-size: 2rem;
+    }
+
+    .stat-number {
+        font-size: 2rem;
+    }
+
+    .testimonial-quote {
+        font-size: 1rem;
+    }
+
+    .cta h2 {
+        font-size: 1.5rem;
+    }
+
+    .newsletter-text h2 {
+        font-size: 1.5rem;
+    }
+
+    .btn {
+        padding: var(--space-3) var(--space-4);
+        font-size: 0.9375rem;
+    }
+}
+
+/* Landscape Mobile Fix */
+@media (max-width: 768px) and (orientation: landscape) {
+    .hero {
+        min-height: auto;
+        padding: var(--space-12) 0;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+}

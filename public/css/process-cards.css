@@ -1,0 +1,99 @@
+/* ========== PROCESS/STEPS CARDS ========== */
+.process-grid,
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-8);
+    margin-top: var(--space-12);
+}
+
+.process-card,
+.step-card {
+    position: relative;
+    background: white;
+    padding: var(--space-8);
+    padding-top: var(--space-12);
+    border-radius: var(--radius-xl);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    transition: all var(--transition-base);
+    border: 1px solid var(--gray-200);
+}
+
+.process-card:hover,
+.step-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(212, 175, 55, 0.15);
+    border-color: var(--gold);
+}
+
+.process-number,
+.step-number {
+    position: absolute;
+    top: -25px;
+    left: var(--space-6);
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #b8860b, #8b6914);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: 800;
+    box-shadow: 0 4px 15px rgba(184, 134, 11, 0.4);
+    z-index: 1;
+}
+
+.process-icon,
+.step-icon {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, rgba(212, 175, 55, 0.1), rgba(184, 134, 11, 0.15));
+    color: var(--gold);
+    border-radius: var(--radius-lg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.75rem;
+    margin-bottom: var(--space-4);
+}
+
+.process-card h3,
+.step-card h3 {
+    font-family: var(--font-heading);
+    font-size: 1.375rem;
+    font-weight: 700;
+    color: var(--gray-900);
+    margin-bottom: var(--space-3);
+}
+
+.process-card p,
+.step-card p {
+    color: var(--gray-600);
+    line-height: 1.7;
+    font-size: 0.9375rem;
+}
+
+@media (max-width: 992px) {
+
+    .process-grid,
+    .steps-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 640px) {
+
+    .process-grid,
+    .steps-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .process-number,
+    .step-number {
+        width: 50px;
+        height: 50px;
+        font-size: 1.25rem;
+    }
+}
